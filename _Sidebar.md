@@ -1,6 +1,9 @@
 # 📕 메인
 - **[메인페이지](https://github.com/boostcampwm-2021/web04-untitled/wiki)**
+
+# 👨🏻‍💻 규칙
 - **[그라운드 룰](https://github.com/boostcampwm-2021/web04-untitled/wiki/%F0%9F%8E%AF-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)**
+- **[개발 규칙](https://github.com/boostcampwm-2021/web04-untitled/wiki/%EA%B0%9C%EB%B0%9C-%EA%B7%9C%EC%B9%99)**
 
 # 📑 스크럼
 <details>
