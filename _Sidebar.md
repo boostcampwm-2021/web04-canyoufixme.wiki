@@ -1,5 +1,5 @@
 # 📕 메인
-- **[메인페이지](/)**
+- **[메인페이지](https://github.com/boostcampwm-2021/web04-untitled/wiki)**
 - **[그라운드 룰]()**
 
 # 📑 스크럼
