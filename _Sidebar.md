@@ -6,7 +6,7 @@
 <details>
   <summary>1주차</summary>
   <ul>
-  <li>**[10월 26일](https://github.com/boostcampwm-2021/web04-untitled/wiki/%F0%9F%93%95-10%EC%9B%94-26%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D)**</li>
+  <li><a href="https://github.com/boostcampwm-2021/web04-untitled/wiki/%F0%9F%93%95-10%EC%9B%94-26%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D">10월 26일</a></li>
   </ul>
 </details>
 
