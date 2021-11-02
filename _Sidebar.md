@@ -34,7 +34,7 @@
   </summary>
   <ul>
     <li>
-      <a href="https://github.com/boostcampwm-2021/web04-canyoufixme/wiki/%F0%9F%93%95-11%EC%9B%94-01%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D">11월 1일</a>
+      <a href="https://github.com/boostcampwm-2021/web04-canyoufixme/wiki/%F0%9F%93%95-11%EC%9B%94-02%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D">11월 2일</a>
     </li>
   </ul>
 </details>
