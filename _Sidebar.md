@@ -6,7 +6,7 @@
 - **[개발 규칙](https://github.com/boostcampwm-2021/web04-canyoufixme/wiki/%EA%B0%9C%EB%B0%9C-%EA%B7%9C%EC%B9%99)**
 
 # 📜 스프린트 계획 회의록
-- [Week 1](https://github.com/boostcampwm-2021/web04-canyoufixme/wiki/%F0%9F%93%9C-Week-1)
+- **[Week 1](https://github.com/boostcampwm-2021/web04-canyoufixme/wiki/%F0%9F%93%9C-Week-1)**
 
 # 📑 스크럼
 <details>
@@ -46,5 +46,5 @@
 </details>
 
 # 📖 회고록
-- [**Week 1**](https://github.com/boostcampwm-2021/web04-canyoufixme/wiki/%F0%9F%93%96-Week-1)
-- [**Week 2**](https://github.com/boostcampwm-2021/web04-canyoufixme/wiki/%F0%9F%93%96-Week-2)
+- **[Week 1](https://github.com/boostcampwm-2021/web04-canyoufixme/wiki/%F0%9F%93%96-Week-1)**
+- **[Week 2](https://github.com/boostcampwm-2021/web04-canyoufixme/wiki/%F0%9F%93%96-Week-2)**
