@@ -47,3 +47,4 @@
 
 # 📖 회고록
 - [Week 1](https://github.com/boostcampwm-2021/web04-canyoufixme/wiki/%F0%9F%93%96-Week-1)
+- [Week 2](https://github.com/boostcampwm-2021/web04-canyoufixme/wiki/%F0%9F%93%96-Week-2)
