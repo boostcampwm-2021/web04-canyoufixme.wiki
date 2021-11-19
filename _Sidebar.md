@@ -60,14 +60,11 @@
 <li>
       <a href="https://github.com/boostcampwm-2021/web04-canyoufixme/wiki/%F0%9F%93%95-11%EC%9B%94-11%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D">11월 11일</a>
     </li>
-<li>
-      <a href="https://github.com/boostcampwm-2021/web04-canyoufixme/wiki/%F0%9F%93%95-11%EC%9B%94-12%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D">11월 12일</a>
-    </li>
   </ul>
 </details>
 <details>
   <summary>
-    <strong>Week 3</strong>
+    <strong>Week 4</strong>
   </summary>
   <ul>
     <li>
@@ -78,9 +75,6 @@
     </li>
 <li>
       <a href="https://github.com/boostcampwm-2021/web04-canyoufixme/wiki/%F0%9F%93%95-11%EC%9B%94-18%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D">11월 18일</a>
-    </li>
-<li>
-      <a href="https://github.com/boostcampwm-2021/web04-canyoufixme/wiki/%F0%9F%93%95-11%EC%9B%94-19%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B8%B0%EB%A1%9D">11월 19일</a>
     </li>
   </ul>
 </details>
