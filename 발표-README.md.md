@@ -4,7 +4,7 @@
 
 # 👨🏻‍💻 팀원 소개
 
-![https://github.com/winters0727.png](https://github.com/winters0727.png)
+<img src="https://github.com/winters0727.png" width=100 height=100 />
 
 ### 🌚  **J094 박춘화**
 
@@ -16,7 +16,7 @@
 
 **👉 [Github Repository](https://github.com/winters0727)**
 
-![https://github.com/dlckdduq1107.png](https://github.com/dlckdduq1107.png)
+<img src="https://github.com/dlckdduq1107.png" width=100 height=100 />
 
 ### 👨🏻‍💼  **J165 이창엽**
 
@@ -27,7 +27,7 @@
 
 **👉 [Github Repository](https://github.com/dlckdduq1107)**
 
-![https://github.com/longnh214.png](https://github.com/longnh214.png)
+<img src="https://github.com/longnh214.png" width=100 height=100 />
 
 ### 👨🏻‍💻  **J205 최낙훈**
 
@@ -39,7 +39,7 @@
 
 **👉 [Github Repository](https://github.com/longnh214)**
 
-![https://github.com/xvezda.png](https://github.com/xvezda.png)
+<img src="https://github.com/xvezda.png" width=100 height=100 />
 
 ### 🤔  **J206 최영근**
 
