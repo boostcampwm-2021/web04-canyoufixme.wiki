@@ -9,6 +9,7 @@
 - **[Week 1](https://github.com/boostcampwm-2021/web04-canyoufixme/wiki/%F0%9F%93%9C-Week-1)**
 - **[Week 2](https://github.com/boostcampwm-2021/web04-canyoufixme/wiki/%F0%9F%93%9C-Week-2)**
 - **[Week 3](https://github.com/boostcampwm-2021/web04-canyoufixme/wiki/%F0%9F%93%9C-Week-3)**
+- **[Week 4](https://github.com/boostcampwm-2021/web04-canyoufixme/wiki/%F0%9F%93%9C-Week-4)**
 
 # 📑 스크럼
 <details>
